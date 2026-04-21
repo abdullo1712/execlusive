@@ -1,0 +1,90 @@
+import React, { useState } from "react";
+import "./Navbar.css";
+import { FaRegHeart } from "react-icons/fa";
+import { FaCartShopping } from "react-icons/fa6";
+import { FaRegUser } from "react-icons/fa";
+import { NavLink } from "react-router-dom";
+import { IoCloseCircle } from "react-icons/io5";
+
+function Navbar() {
+  const [modal, setModal] = useState(false);
+  return (
+    <nav>
+      <div className="cont">
+        <div className="container">
+          <div className="components">
+            <div className="logo">
+              <a href="">
+                <h1>Exclusive</h1>
+              </a>
+            </div>
+            <div className="pages">
+              <ul>
+                <li>
+                  <NavLink to="/">Home</NavLink>
+                </li>
+                <li>
+                  <NavLink to="/contact">Contact</NavLink>
+                </li>
+                <li>
+                  <NavLink to="/about">About</NavLink>
+                </li>
+                <li>
+                  <NavLink to="/signup">Sign Up</NavLink>
+                </li>
+              </ul>
+            </div>
+            <div className="search">
+              <div className="InputContainer">
+                <input
+                  placeholder="Search"
+                  id="input"
+                  className="input"
+                  name="text"
+                  type="text"
+                />
+
+                <label className="labelforsearch" htmlFor="input">
+                  <svg className="searchIcon" viewBox="0 0 512 512">
+                    <path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"></path>
+                  </svg>
+                </label>
+              </div>
+              <FaRegHeart className="hearttt" />
+              <FaCartShopping className="carttt" />
+              <FaRegUser className="user" onClick={() => setModal(true)} />
+              <div className={`modal ${modal ? "active" : ""}`}>
+                <IoCloseCircle
+                  className="modalClose"
+                  onClick={() => setModal(false)}
+                />
+                <div className="mod">
+                  <img src="./imgs/userrr.svg" alt="" />
+                  <p>Manage My Account</p>
+                </div>
+                <div className="mod">
+                  <img src="./imgs/icon-mallbag.svg" alt="" />
+                  <p>My Order</p>
+                </div>
+                <div className="mod">
+                  <img src="./imgs/icon-cancel.svg" alt="" />
+                  <p>My Cancellations</p>
+                </div>
+                <div className="mod">
+                  <img src="./imgs/Icon-Reviews.svg" alt="" />
+                  <p>My Reviews</p>
+                </div>
+                <div className="mod">
+                  <img src="./imgs/Icon-logout.svg" alt="" />
+                  <p>Logout</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  );
+}
+
+export default Navbar;

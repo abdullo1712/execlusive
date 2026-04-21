@@ -1,0 +1,307 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: auto;
+  width: 800px;
+  height: 48px;
+}
+
+nav {
+  position: sticky;
+  top: 0px;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.156);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+.modal.active {
+  display: block;
+}
+.modalbtn {
+  background: transparent;
+  border: none;
+}
+
+.navbar1 {
+  background: #000;
+}
+.logo h1 {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 6px;
+  margin: 0;
+  cursor: default;
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.navbar p {
+  font-weight: 400;
+  font-size: 14px;
+  color: #fafafa;
+}
+.navbar p a {
+  padding: 0px 5px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #fafafa;
+}
+.navbar p a:hover {
+  color: red;
+}
+.navbar select {
+  background-color: #000;
+  color: #fff;
+  padding: 4px 15px 4px 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.navbar select option {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+.InputContainer {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  padding-left: 15px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.075);
+  width: 220px;
+}
+
+.input {
+  width: 170px;
+  height: 100%;
+  border: none;
+  outline: none;
+  font-size: 0.9em;
+  caret-color: rgb(255, 81, 0);
+}
+
+.labelforsearch {
+  cursor: text;
+  padding: 0px 12px;
+}
+
+.searchIcon {
+  width: 13px;
+}
+
+.border {
+  height: 40%;
+  width: 1.3px;
+  background-color: rgb(223, 223, 223);
+}
+
+.micIcon {
+  width: 12px;
+}
+
+.micButton {
+  padding: 0px 15px 0px 12px;
+  border: none;
+  background-color: transparent;
+  height: 40px;
+  cursor: pointer;
+  transition-duration: 0.3s;
+}
+
+.searchIcon path {
+  fill: rgb(114, 114, 114);
+}
+
+.micIcon path {
+  fill: rgb(255, 81, 0);
+}
+
+.micButton:hover {
+  background-color: rgb(255, 230, 230);
+  transition-duration: 0.3s;
+}
+
+.components {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 0px;
+  max-width: 1200px;
+  margin: auto;
+  height: 80px;
+}
+.cont {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.09);
+}
+.pages ul {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  list-style: none;
+}
+
+.pages ul li,
+a {
+  font-weight: 500;
+  font-size: 16px;
+  color: #000000;
+  cursor: pointer;
+  position: relative;
+  text-decoration: none;
+}
+
+.pages ul li::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  left: 50%;
+  bottom: -2px;
+  height: 2px;
+  background: #000000;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.pages ul li:hover::after {
+  width: 100%;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.hearttt {
+  cursor: pointer;
+  width: 25px;
+  height: 25px;
+  transition: all 0.2s ease;
+}
+
+.icon {
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.user {
+  width: 23px;
+  height: 23px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.user:hover {
+  color: #db4444;
+  transform: translateY(-2px);
+}
+
+.hearttt {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hearttt:hover {
+  color: #ff3b3b;
+  transform: scale(1.25);
+}
+
+.carttt {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.carttt:hover {
+  color: #2ec4b6;
+  transform: rotate(-10deg) scale(1.15);
+}
+
+.switch {
+  display: block;
+  --width-of-switch: 3.5em;
+  --height-of-switch: 2em;
+  --size-of-icon: 1.4em;
+  --slider-offset: 0.3em;
+  position: relative;
+  width: var(--width-of-switch);
+  height: var(--height-of-switch);
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.modal {
+  position: absolute;
+  top: 126px;
+  /* right: 0; */
+  left: 1081px;
+  width: 270px;
+  margin: auto;
+  padding: 15px;
+  border-radius: 12px;
+  background: #000000d8;
+  backdrop-filter: blur(150px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  color: #fafafa;
+  display: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.mod {
+  display: flex;
+  align-items: center;
+  line-height: 50px;
+  gap: 15px;
+  text-align: start;
+}
+
+.modalClose {
+  position: absolute;
+  right: 2px;
+  top: 2px;
+  scale: 1.6;
+  color: rgb(255, 255, 255);
+  /* background: #000;
+  border-radius: 50%; */
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  opacity: 0.5;
+}
+
+.modalClose:hover {
+  transform: scale(1.1);
+  color: red;
+  opacity: 1;
+}
+
+.mod:hover{
+  color: red;
+  cursor: pointer;
+  user-select: none;
+}
+
+.mod img{
+  transition: all 0.2s ease-in-out;
+}
+.mod img:hover{
+  transform: scale(1.1);
+}
